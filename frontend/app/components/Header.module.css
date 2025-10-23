@@ -1,0 +1,47 @@
+/* Ficheiro: frontend/app/components/Header.module.css */
+.mainHeader {
+    background: rgba(18, 18, 18, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    position: sticky; /* Ou fixed, se preferires */
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.mainHeader .container { /* Reutiliza a classe container global */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    font-family: var(--font-title); /* Usaremos variáveis globais */
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.mainNav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding: 0; /* Reset do padding */
+    margin: 0; /* Reset da margin */
+}
+
+.mainNav a {
+    color: var(--color-text);
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.mainNav a:hover {
+    color: var(--color-primary);
+}

@@ -1,0 +1,33 @@
+/* Ficheiro: frontend/app/components/Footer.module.css */
+.mainFooter {
+    background: #0a0a0a;
+    color: #777;
+    padding: 30px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin-top: auto; /* Empurra o rodapé para baixo */
+}
+
+.mainFooter .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footerNav {
+    margin-bottom: 15px;
+}
+
+.footerNav a {
+    color: #aaa;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.footerNav a:hover {
+    color: var(--color-primary);
+}
+
+.copyright {
+    font-size: 0.9rem;
+}
